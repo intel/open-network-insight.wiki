@@ -1,1 +1,1 @@
-Welcome to the OpenNetworkInsight wiki!
+Welcome to the Open Network Insight wiki!
